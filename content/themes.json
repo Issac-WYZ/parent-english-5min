@@ -1,0 +1,736 @@
+[
+  {
+    "id": "theme-good-morning",
+    "category": "起床",
+    "title": "Good Morning",
+    "subtitle": "早上好",
+    "goal": "让家长在起床时自然地和孩子说英语",
+    "ageRange": "2-8",
+    "estimatedMinutes": 5,
+    "difficulty": "easy",
+    "phrases": [
+      {
+        "id": "phrase-good-morning-1",
+        "english": "Good morning, sweetheart.",
+        "chinese": "早上好，宝贝。",
+        "usageTip": "孩子刚醒来或你轻轻叫醒孩子时说。",
+        "pronunciationTip": "Good morning 连起来读会更自然，sweetheart 语气放轻。",
+        "parentGuide": "微笑看着孩子说，可以摸摸肩膀或轻轻挥手。",
+        "childResponseExamples": ["Good morning.", "早上好", "挥手"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-good-morning-2",
+        "english": "Time to wake up.",
+        "chinese": "该起床啦。",
+        "usageTip": "准备拉开窗帘或请孩子坐起来时说。",
+        "pronunciationTip": "Time to 可以轻轻连读成 time tuh。",
+        "parentGuide": "边说边做起身动作，让孩子用动作回应即可。",
+        "childResponseExamples": ["坐起来", "再等一下", "Okay."],
+        "isCore": true
+      },
+      {
+        "id": "phrase-good-morning-3",
+        "english": "Open your eyes.",
+        "chinese": "睁开眼睛。",
+        "usageTip": "孩子赖床但已经醒了时，用温柔语气说。",
+        "pronunciationTip": "Open 的 O 拉长一点，eyes 结尾声音轻一点。",
+        "parentGuide": "可以先自己夸张地睁眼示范，再请孩子模仿。",
+        "childResponseExamples": ["睁眼", "笑", "Eyes."],
+        "isCore": true
+      }
+    ],
+    "game": {
+      "id": "game-good-morning",
+      "title": "Wake-Up Hello",
+      "goal": "用一句早安和一个动作完成起床互动。",
+      "instructionEnglish": "Say good morning and wave.",
+      "instructionChinese": "说早上好，并挥挥手。",
+      "steps": [
+        "家长先说 Good morning, sweetheart.",
+        "家长挥手或轻轻击掌。",
+        "请孩子用挥手、微笑或一句 Good morning 回应。"
+      ],
+      "childResponseExamples": ["挥手", "Good morning.", "抱一下"],
+      "parentEncouragement": "你醒来就愿意回应，今天已经有一个温柔的开始了。"
+    },
+    "encouragement": "早上的一句英语，可以从一个微笑开始。",
+    "tags": ["morning", "wake-up", "daily-routine"],
+    "createdAt": "2026-06-08",
+    "updatedAt": "2026-06-08"
+  },
+  {
+    "id": "theme-get-dressed",
+    "category": "穿衣",
+    "title": "Get Dressed",
+    "subtitle": "穿衣服",
+    "goal": "让孩子在穿衣过程中听懂简单指令",
+    "ageRange": "2-8",
+    "estimatedMinutes": 5,
+    "difficulty": "easy",
+    "phrases": [
+      {
+        "id": "phrase-get-dressed-1",
+        "english": "Put on your shirt.",
+        "chinese": "穿上你的上衣。",
+        "usageTip": "递给孩子上衣或准备帮孩子穿衣时说。",
+        "pronunciationTip": "Put on 可以连起来读，shirt 的 sh 轻轻送气。",
+        "parentGuide": "边说边把上衣放到孩子手边，孩子拿起衣服就是回应。",
+        "childResponseExamples": ["拿起上衣", "Shirt.", "我来穿"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-get-dressed-2",
+        "english": "Where are your socks?",
+        "chinese": "你的袜子在哪里？",
+        "usageTip": "找袜子时说，适合让孩子指认或拿取。",
+        "pronunciationTip": "Where are 可以自然连读，socks 结尾 ks 轻一点。",
+        "parentGuide": "看向袜子方向，等待孩子指一指或拿过来。",
+        "childResponseExamples": ["指袜子", "Here.", "在这里"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-get-dressed-3",
+        "english": "You look nice.",
+        "chinese": "你看起来真精神。",
+        "usageTip": "孩子穿好衣服后说，用来温和鼓励。",
+        "pronunciationTip": "look nice 两个词都读清楚，nice 语气轻快。",
+        "parentGuide": "看着孩子的衣服说，可以竖起大拇指。",
+        "childResponseExamples": ["笑", "Nice.", "转一圈"],
+        "isCore": true
+      }
+    ],
+    "game": {
+      "id": "game-get-dressed",
+      "title": "Find and Wear",
+      "goal": "让孩子通过找衣物和穿衣动作理解英文指令。",
+      "instructionEnglish": "Find your socks and put them on.",
+      "instructionChinese": "找到袜子，然后穿上。",
+      "steps": [
+        "把袜子放在孩子能看到的地方。",
+        "家长说 Where are your socks?",
+        "孩子找到后，家长说 Put them on.",
+        "穿好后说 You look nice."
+      ],
+      "childResponseExamples": ["找到袜子", "Socks.", "自己穿袜子"],
+      "parentEncouragement": "你找到袜子了，也听懂了妈妈/爸爸的话。",
+      "safetyNote": "穿衣时不要催促孩子站在不稳的地方。"
+    },
+    "encouragement": "穿衣服也可以是一段很自然的英语时间。",
+    "tags": ["clothes", "shirt", "socks"],
+    "createdAt": "2026-06-08",
+    "updatedAt": "2026-06-08"
+  },
+  {
+    "id": "theme-time-to-eat",
+    "category": "吃饭",
+    "title": "Time to Eat",
+    "subtitle": "吃饭啦",
+    "goal": "让家长在餐桌上使用简单英语互动",
+    "ageRange": "2-8",
+    "estimatedMinutes": 5,
+    "difficulty": "easy",
+    "phrases": [
+      {
+        "id": "phrase-time-to-eat-1",
+        "english": "Time to eat.",
+        "chinese": "吃饭啦。",
+        "usageTip": "准备叫孩子到餐桌前时说。",
+        "pronunciationTip": "Time to 可以轻轻连读，eat 的 ee 音拉长一点。",
+        "parentGuide": "指向餐桌或餐椅，让孩子走过来或坐下。",
+        "childResponseExamples": ["走到餐桌", "Eat.", "来了"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-time-to-eat-2",
+        "english": "Do you want rice?",
+        "chinese": "你想要米饭吗？",
+        "usageTip": "给孩子盛饭或询问要不要某种食物时说。",
+        "pronunciationTip": "Do you 可以自然读成 d'you，rice 结尾轻收。",
+        "parentGuide": "拿着米饭让孩子点头、摇头或说 yes/no。",
+        "childResponseExamples": ["Yes.", "No.", "点头"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-time-to-eat-3",
+        "english": "Take a small bite.",
+        "chinese": "吃一小口。",
+        "usageTip": "孩子尝试新食物或吃饭速度慢时说。",
+        "pronunciationTip": "small bite 读得慢一点，语气要温和。",
+        "parentGuide": "用手比一个小小的动作，提醒孩子不用吃很多。",
+        "childResponseExamples": ["吃一小口", "Small bite.", "我尝尝"],
+        "isCore": true
+      }
+    ],
+    "game": {
+      "id": "game-time-to-eat",
+      "title": "Yes or No Food",
+      "goal": "用 yes/no 回应餐桌上的简单选择。",
+      "instructionEnglish": "Do you want rice? Yes or no?",
+      "instructionChinese": "你想要米饭吗？是还是不是？",
+      "steps": [
+        "家长拿起一种食物。",
+        "问 Do you want rice?",
+        "孩子可以点头、摇头、说 yes 或 no。",
+        "家长按孩子回应给少量食物或换一个选择。"
+      ],
+      "childResponseExamples": ["Yes.", "No.", "点头或摇头"],
+      "parentEncouragement": "你用自己的方式做选择了，这就是很好的互动。"
+    },
+    "encouragement": "餐桌上的一句选择，也是在帮孩子理解真实英语。",
+    "tags": ["food", "meal", "choice"],
+    "createdAt": "2026-06-08",
+    "updatedAt": "2026-06-08"
+  },
+  {
+    "id": "theme-wash-your-hands",
+    "category": "洗手",
+    "title": "Wash Your Hands",
+    "subtitle": "洗手",
+    "goal": "让孩子理解洗手相关的简单表达",
+    "ageRange": "2-8",
+    "estimatedMinutes": 5,
+    "difficulty": "easy",
+    "phrases": [
+      {
+        "id": "phrase-wash-hands-1",
+        "english": "Wash your hands.",
+        "chinese": "洗洗手。",
+        "usageTip": "吃饭前、回家后或玩耍后提醒孩子洗手时说。",
+        "pronunciationTip": "Wash 的 w 要圆唇，hands 结尾轻一点。",
+        "parentGuide": "指向水龙头，带孩子一起做洗手动作。",
+        "childResponseExamples": ["走向水池", "Hands.", "洗手"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-wash-hands-2",
+        "english": "Use some soap.",
+        "chinese": "用一点肥皂。",
+        "usageTip": "孩子开始洗手后，提醒使用洗手液或肥皂时说。",
+        "pronunciationTip": "some soap 两个 s 音都轻轻读清楚。",
+        "parentGuide": "按一点洗手液给孩子看，让孩子模仿。",
+        "childResponseExamples": ["按洗手液", "Soap.", "搓手"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-wash-hands-3",
+        "english": "Rinse and dry.",
+        "chinese": "冲一冲，再擦干。",
+        "usageTip": "洗手最后一步，提醒孩子冲水和擦干时说。",
+        "pronunciationTip": "Rinse 开头 r 轻卷，dry 的 dr 连在一起。",
+        "parentGuide": "先冲水，再递毛巾，让孩子跟着流程做。",
+        "childResponseExamples": ["冲水", "擦手", "Dry."],
+        "isCore": true
+      }
+    ],
+    "game": {
+      "id": "game-wash-your-hands",
+      "title": "Soap Bubbles",
+      "goal": "通过搓泡泡完成洗手英语指令。",
+      "instructionEnglish": "Rub, rub, rub. Make bubbles.",
+      "instructionChinese": "搓一搓，搓出泡泡。",
+      "steps": [
+        "家长说 Wash your hands.",
+        "挤一点洗手液，说 Use some soap.",
+        "一起搓手并说 Rub, rub, rub.",
+        "冲水擦干，说 Rinse and dry."
+      ],
+      "childResponseExamples": ["搓手", "Bubbles.", "泡泡"],
+      "parentEncouragement": "你把小手洗干净了，也跟上了每一步。"
+    },
+    "encouragement": "洗手这件小事，也能变成轻松的英语练习。",
+    "tags": ["hands", "soap", "routine"],
+    "createdAt": "2026-06-08",
+    "updatedAt": "2026-06-08"
+  },
+  {
+    "id": "theme-bath-time",
+    "category": "洗澡",
+    "title": "Bath Time",
+    "subtitle": "洗澡时间",
+    "goal": "让孩子在洗澡时接触轻松的英语表达",
+    "ageRange": "2-8",
+    "estimatedMinutes": 5,
+    "difficulty": "easy",
+    "phrases": [
+      {
+        "id": "phrase-bath-time-1",
+        "english": "Bath time!",
+        "chinese": "洗澡时间到！",
+        "usageTip": "准备带孩子去洗澡时说。",
+        "pronunciationTip": "Bath 的 th 轻轻咬舌，time 读得轻快。",
+        "parentGuide": "拿好毛巾或睡衣，让孩子知道要开始洗澡了。",
+        "childResponseExamples": ["去浴室", "Bath.", "洗澡啦"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-bath-time-2",
+        "english": "Splash the water.",
+        "chinese": "拍拍水。",
+        "usageTip": "孩子洗澡时轻轻玩水，可以用这句互动。",
+        "pronunciationTip": "Splash 开头 spl 连读，water 读得自然放松。",
+        "parentGuide": "示范轻轻拍水，提醒动作要小。",
+        "childResponseExamples": ["轻拍水", "Splash.", "笑"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-bath-time-3",
+        "english": "All clean now.",
+        "chinese": "现在洗干净啦。",
+        "usageTip": "洗完澡准备擦干时说。",
+        "pronunciationTip": "All clean 两个词连起来读，now 语气收尾。",
+        "parentGuide": "边擦干边说，让孩子感受完成感。",
+        "childResponseExamples": ["点头", "Clean.", "干净啦"],
+        "isCore": true
+      }
+    ],
+    "game": {
+      "id": "game-bath-time",
+      "title": "Tiny Splash",
+      "goal": "用轻轻拍水的动作理解 splash 和 clean。",
+      "instructionEnglish": "Splash softly, then get clean.",
+      "instructionChinese": "轻轻拍水，然后洗干净。",
+      "steps": [
+        "家长说 Bath time!",
+        "示范轻轻拍水，说 Splash the water.",
+        "帮孩子清洗，说 All clean now.",
+        "用毛巾包好孩子并说一句鼓励。"
+      ],
+      "childResponseExamples": ["轻拍水", "Splash.", "Clean."],
+      "parentEncouragement": "你轻轻玩水，也配合洗干净了。",
+      "safetyNote": "洗澡互动必须由家长全程看护，地面和浴盆注意防滑。"
+    },
+    "encouragement": "洗澡时的轻松一句话，比正式学习更容易被孩子接受。",
+    "tags": ["bath", "water", "clean"],
+    "createdAt": "2026-06-08",
+    "updatedAt": "2026-06-08"
+  },
+  {
+    "id": "theme-bedtime",
+    "category": "睡前",
+    "title": "Bedtime",
+    "subtitle": "睡觉啦",
+    "goal": "用温柔的英语帮助孩子进入睡前状态",
+    "ageRange": "2-8",
+    "estimatedMinutes": 5,
+    "difficulty": "easy",
+    "phrases": [
+      {
+        "id": "phrase-bedtime-1",
+        "english": "Time for bed.",
+        "chinese": "该睡觉啦。",
+        "usageTip": "准备关灯、收玩具或上床时说。",
+        "pronunciationTip": "Time for 连读自然一点，bed 结尾轻收。",
+        "parentGuide": "放慢声音，带孩子走到床边。",
+        "childResponseExamples": ["上床", "Bed.", "还想玩"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-bedtime-2",
+        "english": "Close your eyes.",
+        "chinese": "闭上眼睛。",
+        "usageTip": "孩子躺好后，温柔提醒准备睡觉时说。",
+        "pronunciationTip": "Close 的 o 拉长一点，eyes 结尾轻一点。",
+        "parentGuide": "自己也轻轻闭眼示范，不催促孩子马上睡着。",
+        "childResponseExamples": ["闭眼", "Eyes.", "抱玩具"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-bedtime-3",
+        "english": "Sweet dreams.",
+        "chinese": "做个好梦。",
+        "usageTip": "睡前亲吻、拥抱或关灯前说。",
+        "pronunciationTip": "Sweet dreams 读得轻柔，dreams 结尾不用很重。",
+        "parentGuide": "说完可以轻拍孩子，让英语成为睡前仪式的一部分。",
+        "childResponseExamples": ["晚安", "Sweet dreams.", "抱一下"],
+        "isCore": true
+      }
+    ],
+    "game": {
+      "id": "game-bedtime",
+      "title": "Sleepy Teddy",
+      "goal": "用玩偶模拟睡觉流程，降低睡前抗拒。",
+      "instructionEnglish": "Teddy is sleepy. Close your eyes.",
+      "instructionChinese": "小熊困了，闭上眼睛。",
+      "steps": [
+        "拿一个玩偶放到枕头旁。",
+        "家长说 Teddy is sleepy.",
+        "对玩偶说 Close your eyes.",
+        "孩子也可以让玩偶躺好，最后说 Sweet dreams."
+      ],
+      "childResponseExamples": ["让玩偶躺下", "Night night.", "闭眼"],
+      "parentEncouragement": "你帮小熊准备睡觉了，也让自己慢慢安静下来。"
+    },
+    "encouragement": "睡前英语可以很轻，不需要多，只要温柔。",
+    "tags": ["sleep", "bed", "night"],
+    "createdAt": "2026-06-08",
+    "updatedAt": "2026-06-08"
+  },
+  {
+    "id": "theme-lets-play",
+    "category": "玩具",
+    "title": "Let’s Play",
+    "subtitle": "一起玩",
+    "goal": "让家长在玩玩具时自然说英语",
+    "ageRange": "2-8",
+    "estimatedMinutes": 5,
+    "difficulty": "easy",
+    "phrases": [
+      {
+        "id": "phrase-lets-play-1",
+        "english": "Let's play together.",
+        "chinese": "我们一起玩吧。",
+        "usageTip": "家长准备加入孩子玩玩具时说。",
+        "pronunciationTip": "Let's play 可以连起来读，together 重音在 ge 附近。",
+        "parentGuide": "坐到孩子旁边，拿起一个玩具发出邀请。",
+        "childResponseExamples": ["递玩具", "Play.", "一起来"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-lets-play-2",
+        "english": "Your turn.",
+        "chinese": "轮到你了。",
+        "usageTip": "轮流搭积木、推车或玩角色游戏时说。",
+        "pronunciationTip": "Your turn 两个 r 音轻轻带过，不用太用力。",
+        "parentGuide": "先做一次动作，再把玩具递给孩子。",
+        "childResponseExamples": ["接过玩具", "My turn.", "轮到我"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-lets-play-3",
+        "english": "Great idea!",
+        "chinese": "这个想法真不错！",
+        "usageTip": "孩子提出玩法或做出创意动作时说。",
+        "pronunciationTip": "Great 的 gr 连起来，idea 分成 i-de-a 轻读。",
+        "parentGuide": "用真诚语气回应孩子的玩法，而不是纠正玩法。",
+        "childResponseExamples": ["笑", "Again.", "继续玩"],
+        "isCore": true
+      }
+    ],
+    "game": {
+      "id": "game-lets-play",
+      "title": "Take Turns",
+      "goal": "在轮流玩玩具中理解 your turn 和 my turn。",
+      "instructionEnglish": "My turn. Your turn.",
+      "instructionChinese": "轮到我。轮到你。",
+      "steps": [
+        "选一个孩子正在玩的玩具。",
+        "家长先做一个简单动作，说 My turn.",
+        "把玩具递给孩子，说 Your turn.",
+        "孩子完成后，家长说 Great idea!"
+      ],
+      "childResponseExamples": ["接过玩具", "My turn.", "做一个动作"],
+      "parentEncouragement": "你愿意轮流玩，已经在认真互动了。"
+    },
+    "encouragement": "玩具时间不需要变成课堂，只要自然说一句就很好。",
+    "tags": ["toys", "play", "turn-taking"],
+    "createdAt": "2026-06-08",
+    "updatedAt": "2026-06-08"
+  },
+  {
+    "id": "theme-find-colors",
+    "category": "颜色",
+    "title": "Find Colors",
+    "subtitle": "找颜色",
+    "goal": "通过找颜色游戏认识常见颜色",
+    "ageRange": "2-8",
+    "estimatedMinutes": 5,
+    "difficulty": "easy",
+    "phrases": [
+      {
+        "id": "phrase-find-colors-1",
+        "english": "Find something red.",
+        "chinese": "找一个红色的东西。",
+        "usageTip": "在房间里或户外看到不同颜色物品时说。",
+        "pronunciationTip": "Find 结尾 d 轻收，red 短而清楚。",
+        "parentGuide": "先环顾四周，让孩子指一个红色物品即可。",
+        "childResponseExamples": ["指红色物品", "Red.", "这个"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-find-colors-2",
+        "english": "What color is it?",
+        "chinese": "它是什么颜色？",
+        "usageTip": "孩子拿起或指向物品后问。",
+        "pronunciationTip": "What color 连读自然，color 第一个音节更重。",
+        "parentGuide": "如果孩子不会说，可以家长先说答案让孩子听。",
+        "childResponseExamples": ["Red.", "红色", "指颜色"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-find-colors-3",
+        "english": "I see blue.",
+        "chinese": "我看到蓝色。",
+        "usageTip": "家长先示范找颜色时说。",
+        "pronunciationTip": "I see 连起来很自然，blue 拉长一点。",
+        "parentGuide": "指向蓝色物品，让孩子跟着看或找另一个。",
+        "childResponseExamples": ["Blue.", "我也看到了", "指蓝色"],
+        "isCore": true
+      }
+    ],
+    "game": {
+      "id": "game-find-colors",
+      "title": "Color Hunt",
+      "goal": "用指认方式找出 1-2 个颜色物品。",
+      "instructionEnglish": "Find something red. I see blue.",
+      "instructionChinese": "找红色的东西。我看到蓝色。",
+      "steps": [
+        "家长先说 I see blue，并指一个蓝色物品。",
+        "再说 Find something red.",
+        "孩子指到任何红色物品都可以。",
+        "家长问 What color is it? 并给出温和提示。"
+      ],
+      "childResponseExamples": ["指颜色", "Red.", "Blue."],
+      "parentEncouragement": "你找到了颜色，眼睛观察得很认真。"
+    },
+    "encouragement": "颜色游戏可以很短，只要孩子愿意看一看、指一指。",
+    "tags": ["colors", "red", "blue"],
+    "createdAt": "2026-06-08",
+    "updatedAt": "2026-06-08"
+  },
+  {
+    "id": "theme-count-with-me",
+    "category": "数字",
+    "title": "Count With Me",
+    "subtitle": "一起数数",
+    "goal": "通过日常物品练习 1-5 的数字",
+    "ageRange": "2-8",
+    "estimatedMinutes": 5,
+    "difficulty": "easy",
+    "phrases": [
+      {
+        "id": "phrase-count-with-me-1",
+        "english": "Count with me.",
+        "chinese": "和我一起数。",
+        "usageTip": "数积木、水果、台阶或玩具时说。",
+        "pronunciationTip": "Count 的 t 轻收，with me 连读自然。",
+        "parentGuide": "先伸出手指或摆好物品，邀请孩子一起数。",
+        "childResponseExamples": ["One, two.", "数手指", "一起数"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-count-with-me-2",
+        "english": "One, two, three.",
+        "chinese": "一、二、三。",
+        "usageTip": "刚开始数 1-3 时说，适合低龄孩子。",
+        "pronunciationTip": "three 的 th 轻轻咬舌，不需要过度强调。",
+        "parentGuide": "每说一个数字就点一个物品。",
+        "childResponseExamples": ["跟着说数字", "点物品", "Three."],
+        "isCore": true
+      },
+      {
+        "id": "phrase-count-with-me-3",
+        "english": "How many blocks?",
+        "chinese": "有多少块积木？",
+        "usageTip": "孩子面前有积木或类似物品时问。",
+        "pronunciationTip": "How many 轻快连读，blocks 结尾 ks 轻收。",
+        "parentGuide": "如果孩子不会答，家长可以一起数给孩子听。",
+        "childResponseExamples": ["Three.", "三个", "指积木"],
+        "isCore": true
+      }
+    ],
+    "game": {
+      "id": "game-count-with-me",
+      "title": "Tiny Counting",
+      "goal": "用 1-5 个家庭物品完成一次数数互动。",
+      "instructionEnglish": "Count with me. One, two, three.",
+      "instructionChinese": "和我一起数。一、二、三。",
+      "steps": [
+        "拿出 3-5 个积木或水果。",
+        "家长说 Count with me.",
+        "每点一个物品，说一个数字。",
+        "最后问 How many blocks?"
+      ],
+      "childResponseExamples": ["点数", "Three.", "再数一次"],
+      "parentEncouragement": "你愿意一起数，就是很好的开始。"
+    },
+    "encouragement": "数数不需要快，跟着节奏一起点一点就可以。",
+    "tags": ["numbers", "counting", "blocks"],
+    "createdAt": "2026-06-08",
+    "updatedAt": "2026-06-08"
+  },
+  {
+    "id": "theme-animal-sounds",
+    "category": "动物",
+    "title": "Animal Sounds",
+    "subtitle": "动物声音",
+    "goal": "通过动物叫声进行轻松互动",
+    "ageRange": "2-8",
+    "estimatedMinutes": 5,
+    "difficulty": "easy",
+    "phrases": [
+      {
+        "id": "phrase-animal-sounds-1",
+        "english": "What animal is this?",
+        "chinese": "这是什么动物？",
+        "usageTip": "看绘本、玩动物玩具或看到动物图片时说。",
+        "pronunciationTip": "animal 第一个音节更重，this 轻轻咬舌。",
+        "parentGuide": "指着动物，不急着让孩子答完整句。",
+        "childResponseExamples": ["Dog.", "小狗", "指动物"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-animal-sounds-2",
+        "english": "A dog says woof.",
+        "chinese": "小狗汪汪叫。",
+        "usageTip": "看到狗或狗玩具时，用声音互动。",
+        "pronunciationTip": "dog 短促，woof 像轻轻模仿叫声。",
+        "parentGuide": "家长先模仿 woof，再邀请孩子模仿。",
+        "childResponseExamples": ["Woof.", "汪汪", "模仿小狗"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-animal-sounds-3",
+        "english": "Can you roar?",
+        "chinese": "你会吼一声吗？",
+        "usageTip": "玩狮子、老虎等动物角色时说。",
+        "pronunciationTip": "roar 可以拉长一点，语气好玩但不吓人。",
+        "parentGuide": "自己先轻轻 roar 一声，让孩子模仿或做动作。",
+        "childResponseExamples": ["Roar!", "做狮子动作", "笑"],
+        "isCore": true
+      }
+    ],
+    "game": {
+      "id": "game-animal-sounds",
+      "title": "Animal Echo",
+      "goal": "通过模仿动物声音完成轻松英语互动。",
+      "instructionEnglish": "A dog says woof. Can you roar?",
+      "instructionChinese": "小狗汪汪叫。你会吼一声吗？",
+      "steps": [
+        "选一本动物书或一个动物玩具。",
+        "家长问 What animal is this?",
+        "家长说 A dog says woof 并示范声音。",
+        "换一个动物，请孩子用声音或动作回应。"
+      ],
+      "childResponseExamples": ["Woof.", "Roar!", "模仿动物动作"],
+      "parentEncouragement": "你用声音和动作参加了游戏，很自然。"
+    },
+    "encouragement": "动物声音很适合轻松开口，笑出来也很好。",
+    "tags": ["animals", "sounds", "pretend-play"],
+    "createdAt": "2026-06-08",
+    "updatedAt": "2026-06-08"
+  },
+  {
+    "id": "theme-how-do-you-feel",
+    "category": "情绪",
+    "title": "How Do You Feel?",
+    "subtitle": "你感觉怎么样",
+    "goal": "帮助孩子听懂简单情绪表达",
+    "ageRange": "2-8",
+    "estimatedMinutes": 5,
+    "difficulty": "medium",
+    "phrases": [
+      {
+        "id": "phrase-how-feel-1",
+        "english": "How do you feel?",
+        "chinese": "你感觉怎么样？",
+        "usageTip": "孩子开心、哭闹、累了或需要表达感受时说。",
+        "pronunciationTip": "How do you 可以自然连读，feel 拉长一点。",
+        "parentGuide": "语气放慢，不急着让孩子回答英文。",
+        "childResponseExamples": ["Happy.", "不开心", "指表情"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-how-feel-2",
+        "english": "Are you happy?",
+        "chinese": "你开心吗？",
+        "usageTip": "孩子笑、兴奋或完成一件事后问。",
+        "pronunciationTip": "happy 第一个音节更重，语气上扬。",
+        "parentGuide": "配合笑脸，让孩子点头、摇头或说 yes/no。",
+        "childResponseExamples": ["Yes.", "Happy.", "点头"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-how-feel-3",
+        "english": "It's okay to feel sad.",
+        "chinese": "难过也没关系。",
+        "usageTip": "孩子失落、哭泣或不想配合时，用来接纳情绪。",
+        "pronunciationTip": "It's okay 轻柔连读，sad 读短一点。",
+        "parentGuide": "先接纳孩子情绪，可以抱一抱，不急着要求孩子说英语。",
+        "childResponseExamples": ["抱抱", "Sad.", "我难过"],
+        "isCore": true
+      }
+    ],
+    "game": {
+      "id": "game-how-do-you-feel",
+      "title": "Face Check",
+      "goal": "用表情动作帮助孩子理解 happy 和 sad。",
+      "instructionEnglish": "Show me a happy face. Show me a sad face.",
+      "instructionChinese": "给我看一个开心脸。给我看一个难过脸。",
+      "steps": [
+        "家长先做开心表情，说 happy face.",
+        "再做难过表情，说 sad face.",
+        "请孩子选择或模仿一个表情。",
+        "问 How do you feel? 允许孩子用中文或动作回答。"
+      ],
+      "childResponseExamples": ["做笑脸", "Sad.", "抱抱"],
+      "parentEncouragement": "你愿意表达感觉，这比说得标准更重要。"
+    },
+    "encouragement": "情绪词不是考试答案，是家长理解孩子的一扇小窗。",
+    "tags": ["feelings", "happy", "sad"],
+    "createdAt": "2026-06-08",
+    "updatedAt": "2026-06-08"
+  },
+  {
+    "id": "theme-go-outside",
+    "category": "户外",
+    "title": "Go Outside",
+    "subtitle": "去户外",
+    "goal": "在户外活动中使用简单英语",
+    "ageRange": "2-8",
+    "estimatedMinutes": 5,
+    "difficulty": "easy",
+    "phrases": [
+      {
+        "id": "phrase-go-outside-1",
+        "english": "Let's go outside.",
+        "chinese": "我们去外面吧。",
+        "usageTip": "准备出门散步、去小区或公园时说。",
+        "pronunciationTip": "Let's go 连读轻快，outside 重音在 out。",
+        "parentGuide": "拿好鞋子或外套，让孩子知道要出门。",
+        "childResponseExamples": ["走向门口", "Outside.", "出去玩"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-go-outside-2",
+        "english": "Look at the sky.",
+        "chinese": "看天空。",
+        "usageTip": "出门后看到天空、云或太阳时说。",
+        "pronunciationTip": "Look at 可以轻轻连读，sky 拉长一点。",
+        "parentGuide": "抬头指向天空，让孩子跟着看。",
+        "childResponseExamples": ["抬头看", "Sky.", "有云"],
+        "isCore": true
+      },
+      {
+        "id": "phrase-go-outside-3",
+        "english": "Hold my hand.",
+        "chinese": "牵着我的手。",
+        "usageTip": "过路口、上下楼梯或人多时说。",
+        "pronunciationTip": "Hold 的 o 拉长，hand 结尾轻收。",
+        "parentGuide": "伸出手等待孩子牵住，先保证安全。",
+        "childResponseExamples": ["牵手", "Hand.", "抓住家长"],
+        "isCore": true
+      }
+    ],
+    "game": {
+      "id": "game-go-outside",
+      "title": "Look and Point",
+      "goal": "在户外通过看和指认完成简单英语互动。",
+      "instructionEnglish": "Look at the sky. Point to a tree.",
+      "instructionChinese": "看天空。指一棵树。",
+      "steps": [
+        "出门后先说 Let's go outside.",
+        "停在安全位置，说 Look at the sky.",
+        "请孩子指一个树、云或车。",
+        "在人多或过路口时说 Hold my hand."
+      ],
+      "childResponseExamples": ["指天空", "Tree.", "牵手"],
+      "parentEncouragement": "你在外面观察到了很多东西，也听懂了简单指令。",
+      "safetyNote": "户外互动必须先保证安全，过路口和人多处先牵手。"
+    },
+    "encouragement": "户外英语不需要正式开始，看到什么就说一句。",
+    "tags": ["outside", "sky", "safety"],
+    "createdAt": "2026-06-08",
+    "updatedAt": "2026-06-08"
+  }
+]
